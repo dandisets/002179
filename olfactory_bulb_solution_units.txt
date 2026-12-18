@@ -1,0 +1,2 @@
+Solution concentrations are in mM unless otherwise specified. This convention applies to solute concentrations only. Keep the indicated w/v convention for biocytin.
+In olfactory_bulb_experimentDays_metadata.csv, acsf_slicing, acsf_incubating and acsf_recording refer to acsf# in olfactory_bulb_acsf_types.csv. The intra field refers to batch_no in olfactory_bulb_intras.csv. Blank fields indicate missing entries. Dates in solution tables preserve the original CSV text.

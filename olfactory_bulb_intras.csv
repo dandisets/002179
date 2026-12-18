@@ -1,0 +1,3 @@
+batch_no,date_prepared,volume_prepared,pH,osmolarity,NaCl,K-gluconate,HEPES,EGTA,CaCl2,MgATP,Na2GTP,biocytin(w/v)
+10,1/8/18,20,7.15,290,4,140,10,0.01,0.001,4,,
+11,15/8/18,20,7.2,308,4,140,10,0.01,0.001,4,,

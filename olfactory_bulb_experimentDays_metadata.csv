@@ -1,0 +1,9 @@
+date,animal_species,virusinjection_ID,genetics,sex,age_inmonths,slicing_target_structure,slicing_temp,slice_thickness,acsf_slicing,acsf_incubating,acsf_recording,intra,intra_dyeadded,specialchemicals_type,specialchemicals_notes,other_notes
+20180724,mouse,,,,,olfactory_bulb,hot,,1,1,1,,,AVP,,
+20180725,mouse,,,,,olfactory_bulb,hot,,1,1,1,,,oxytocin,,
+20180805,mouse,,,,,olfactory_bulb,hot,,3,3,3,,,oxytocin,"puffs, not bath-applied",
+20180828,mouse,,,,young,olfactory_bulb,hot,,3,3,3,11,,oxytocin,"puffs, not bath-applied",
+20180829,mouse,,,,young,olfactory_bulb,hot,,3,3,3,11,,oxytocin,"puffs, not bath-applied",
+20180830,mouse,,WT,f,8,olfactory_bulb,hot,,3,3,3,11,,"oxytocin, and oxytocin receptor blocker","oxytocin puffs, blocker in bath",
+20180902,mouse,,,,young,olfactory_bulb,hot,,3,3,3,10,,oxytocin,puffs,
+20180904,mouse,,,f,mother,olfactory_bulb,hot,,3,3,3,11,,"oxytocin, and oxytocin receptor blocker","oxytocin puffs, blocker in bath",

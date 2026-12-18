@@ -1,0 +1,12 @@
+{
+  "Channels": [{
+    "Name": "Default",
+    "DisplayMode": 1,
+    "HistogramMax": -1,
+    "Max": 9705,
+    "Gamma": 1,
+    "Min": 3444,
+    "Color": -1
+  }],
+  "Comments": {"Summary": ""}
+}
